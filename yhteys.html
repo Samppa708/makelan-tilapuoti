@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<link rel="stylesheet" href="style.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yhteydenotto – Mäkelän Tilapuoti</title>
+</head>
+
+<body>
+    <h1>Mäkelän Tilapuoti</h1>
+    <nav>
+        <a href="index.html">Etusivu</a>
+        <a href="tuotteet.html">Tuotteet</a>
+        <a href="vierailu.html">Vierailu</a>
+        <a href="yhteys.html">Yhteydenotto</a>
+    </nav>
+    <h2>Ota yhteyttä</h2>
+
+    <p>Voit kysyä tuotteiden saatavuudesta tai suuremmista tilauksista.</p>
+
+    <form id="yhteyslomake">
+        <label for="nimi">Nimi:</label>
+        <input type="text" id="nimi" name="nimi" required>
+
+        <label for="email">Sähköposti:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="viesti">Viesti:</label>
+        <textarea id="viesti" name="viesti" required></textarea>
+
+        <button type="submit">Lähetä viesti</button>
+    </form>
+
+    <p id="palaute" role="status"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
